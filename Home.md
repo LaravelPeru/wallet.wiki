@@ -5,9 +5,19 @@ Wallet es una aplicación web para gestionar las finanzas personales, como son e
 Realizado con el framework PHP Laravel 5.2 y componentes JavaScript.
 
 ***
+### REQUERIMIENTOS ###
+
+Los requerimientos necesarios para el proyecto son:
+* **PHP 5.5.9** minimo
+* Tener PHP disponible desde la consola
+* Editor de Texto
+* Internet
+
+
+***
 ### INSTALACIÓN Y CONFIGURACIÓN ###
 
-Se va proceder a instalar el framework **Laravel** y realizar la configuración base para su funcionamiento.
+Se va proceder a instalar el framework **Laravel** usado para el _Proyecto Wallet_ y realizar la configuración base para su funcionamiento.
 
  1. Descargar proyecto `https://www.dropbox.com/s/y5hrvv30r7ckg4c/wallet.rar?dl=1`
  2. Descomprimir en la carpeta `wallet`
