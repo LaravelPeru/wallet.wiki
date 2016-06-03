@@ -19,7 +19,7 @@ Los requerimientos necesarios para el proyecto son:
 
 Se va proceder a instalar el framework **Laravel** usado para el _Proyecto Wallet_ y realizar la configuración base para su funcionamiento.
 
- 1. Descargar proyecto `https://www.dropbox.com/s/y5hrvv30r7ckg4c/wallet.rar?dl=1`
+ 1. Descargar proyecto [https://www.dropbox.com/s/y5hrvv30r7ckg4c/wallet.rar?dl=1](https://www.dropbox.com/s/y5hrvv30r7ckg4c/wallet.rar?dl=1)
  2. Descomprimir en la carpeta `wallet`
  3. Ubicar su consola en la carpeta `wallet`
  4. Crear el archivo SQLite: `touch ./database/database.sqlite`
