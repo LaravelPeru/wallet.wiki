@@ -31,4 +31,4 @@ Con todo lo anterior tenemos nuestra instalación de **Laravel** funcionando.
 
 Si vamos a la ruta [Localhost](http://localhost:8000) debemos ver la siguiente:
 
-![LARAVEL WELCOME](http://pasteboard.co/1ovn0NkH.png)
+![LARAVEL WELCOME](https://cdn.pbrd.co/images/1ovn0NkH.png)
